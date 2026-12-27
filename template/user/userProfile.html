@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Burger King - Food Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free Website Template" name="keywords">
+    <meta content="Free Website Template" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400|Nunito:600,700" rel="stylesheet"> 
+
+    <!-- CSS Libraries -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="{% static 'lib/animate/animate.min.css'%}" rel="stylesheet">
+    <link href="{% static 'lib/owlcarousel/assets/owl.carousel.min.css'%}" rel="stylesheet">
+    <link href="{% static 'lib/flaticon/font/flaticon.css'%}" rel="stylesheet">
+    <link href="{% static 'lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css'%}" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="{% static 'css/style.css'%}" rel="stylesheet">
+
+    <style>
+        .card-container {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0.1);
+            padding: 30px;
+            text-align: center;
+            width: 300px;
+            margin: auto;
+        }
+        .card-container img.round {
+            border-radius: 50%;
+            width: 100px;
+        }
+        .card-container .buttons button {
+            margin: 5px;
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+        }
+        .card-container .buttons .ghost {
+            background: transparent;
+            border: 1px solid #000;
+        }
+        .card-container .skills ul {
+            list-style: none;
+            padding: 0;
+        }
+    </style>
+
+</head>
+<body>
+
+<!-- Navbar Start -->
+<div class="navbar navbar-expand-lg bg-light navbar-light">
+    <div class="container-fluid">
+        <a href="index.html" class="navbar-brand">Burger <span>King</span></a>
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+            <div class="navbar-nav ml-auto">
+                <a href="/index.html" class="nav-item nav-link active">Home</a>
+                <a href="/booking_details" class="nav-item nav-link">Booking</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Products</a>
+                    <div class="dropdown-menu">
+                        <a href="/add_product" class="dropdown-item">Add Products</a>
+                        <a href="/view_product" class="dropdown-item">View Products</a>
+                       
+                    </div>
+                </div>
+                <a href="/user_profile" class="nav-item nav-link">Profile</a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Navbar End -->
+
+<!-- Carousel Start -->
+<div class="carousel">
+    <div class="container-fluid">
+        <div class="owl-carousel">
+            <div class="carousel-item">
+                <div class="carousel-img">
+                    <img src="{% static 'img/carousel-1.jpg'%}" alt="Image">
+                </div>
+                <div class="carousel-text">
+                    <h1><span>user profile</span></h1>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-img">
+                    <img src="{% static 'img/carousel-2.jpg'%}" alt="Image">
+                </div>
+                <div class="carousel-text">
+                    <h1><span>user profile</span></h1>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-img">
+                    <img src="{% static 'img/carousel-3.jpg'%}" alt="Image">
+                </div>
+                <div class="carousel-text">
+                    <h1><span>user profile</span></h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Carousel End -->
+
+<!-- Profile Card Start -->
+<div class="card-container">
+    <span class="pro">PRO</span>
+    <img class="round" src="https://randomuser.me/api/portraits/women/79.jpg" alt="user" />
+    <h3>Ricky Park</h3>
+    <h6>New York</h6>
+    <p>User interface designer and <br/> front-end developer</p>
+    <div class="buttons">
+        <button class="primary">Message</button>
+        <button class="primary ghost">Following</button>
+    </div>
+    <div class="skills">
+        <h6>Skills</h6>
+        <ul>
+            <li>UI / UX</li>
+            <li>Front End Development</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Node</li>
+        </ul>
+    </div>
+</div>
+<!-- Profile Card End -->
+
+<a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+<script src="{% static 'lib/owlcarousel/owl.carousel.min.js'%}"></script>
+<script src="{% static 'lib/tempusdominus/js/moment.min.js'%}"></script>
+<script src="{% static 'lib/easing/easing.min.js'%}"></script>
+<script src="{% static 'lib/tempusdominus/js/moment-timezone.min.js'%}"></script>
+<script src="{% static 'lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js'%}"></script>
+
+<!-- Contact Javascript File -->
+<script src="{% static 'mail/jqBootstrapValidation.min.js'%}"></script>
+<script src="{% static 'mail/contact.js'%}"></script>
+
+<!-- Template Javascript -->
+<script src="{% static 'js/main.js'%}"></script>
+
+</body>
+</html>
